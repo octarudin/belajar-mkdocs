@@ -5,14 +5,14 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <link rel="shortcut icon" href="../../img/favicon.ico" />
-    <title>Iwdg - My STM32 Documentation</title>
+    <title>Internal Watchdog - My STM32 Documentation</title>
     <link rel="stylesheet" href="../../css/theme.css" />
     <link rel="stylesheet" href="../../css/theme_extra.css" />
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
     
       <script>
         // Current page data
-        var mkdocs_page_name = "Iwdg";
+        var mkdocs_page_name = "Internal Watchdog";
         var mkdocs_page_input_path = "system\\iwdg.md";
         var mkdocs_page_url = null;
       </script>
@@ -22,6 +22,14 @@
     <![endif]-->
       <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
       <script>hljs.highlightAll();</script> 
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-ABC123"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', "G-ABC123");
+      </script>
 </head>
 
 <body class="wy-body-for-nav" role="document">
@@ -41,45 +49,45 @@
       <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption"><span class="caption-text">Introduction</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="" href="../../started.md">Getting Started</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../introduction/started/">Getting Started</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../howto.md">How To</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../introduction/howto/">How To</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../about.md">About</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../introduction/about/">About</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">Peripheral</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="" href="../../adc.md">ADC</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/adc/">ADC</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../can.md">CAN</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/can/">CAN</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../dac.md">DAC</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/dac/">DAC</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../i2c.md">I2C</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/i2c/">I2C</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../spi.md">SPI</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/spi/">SPI</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../gpio.md">GPIO</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/gpio/">GPIO</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../usart.md">USART</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../../peripheral/usart/">USART</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">System</span></p>
-              <ul>
-                  <li class="toctree-l1"><a class="" href="../../dma.md">DMA</a>
+              <ul class="current">
+                  <li class="toctree-l1"><a class="reference internal" href="../dma/">DMA</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../rcc.md">RCC</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../rcc/">RCC</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../timer.md">Timer</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../timer/">Timer</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../rtos.md">FreeRTOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../rtos/">FreeRTOS</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../nvic.md">Interrupt</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../nvic/">Interrupt</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../iwdg.md">Internal Watchdog</a>
+                  <li class="toctree-l1 current"><a class="reference internal current" href="#">Internal Watchdog</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="../../ext-nvic.md">External Interrupt</a>
+                  <li class="toctree-l1"><a class="reference internal" href="../ext-nvic/">External Interrupt</a>
                   </li>
               </ul>
       </div>
@@ -96,7 +104,8 @@
         <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
   <ul class="wy-breadcrumbs">
     <li><a href="../.." class="icon icon-home" aria-label="Docs"></a></li>
-      <li class="breadcrumb-item active">Iwdg</li>
+          <li class="breadcrumb-item">System</li>
+      <li class="breadcrumb-item active">Internal Watchdog</li>
     <li class="wy-breadcrumbs-aside">
     </li>
   </ul>
@@ -109,6 +118,10 @@
               
             </div>
           </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../nvic/" class="btn btn-neutral float-left" title="Interrupt"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../ext-nvic/" class="btn btn-neutral float-right" title="External Interrupt">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
 
   <hr/>
 
@@ -130,6 +143,10 @@
   <span class="rst-current-version" data-toggle="rst-current-version">
     
     
+      <span><a href="../nvic/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../ext-nvic/" style="color: #fcfcfc">Next &raquo;</a></span>
     
   </span>
 </div>
@@ -137,6 +154,7 @@
     <script>var base_url = "../..";</script>
     <script src="../../js/theme_extra.js"></script>
     <script src="../../js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js"></script>
       <script src="../../search/main.js"></script>
     <script>
         jQuery(function () {

@@ -15,6 +15,14 @@
     <![endif]-->
       <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
       <script>hljs.highlightAll();</script> 
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-ABC123"></script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', "G-ABC123");
+      </script>
 </head>
 
 <body class="wy-body-for-nav" role="document">
@@ -34,45 +42,45 @@
       <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
               <p class="caption"><span class="caption-text">Introduction</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="" href="./started.md">Getting Started</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./introduction/started/">Getting Started</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./howto.md">How To</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./introduction/howto/">How To</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./about.md">About</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./introduction/about/">About</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">Peripheral</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="" href="./adc.md">ADC</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/adc/">ADC</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./can.md">CAN</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/can/">CAN</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./dac.md">DAC</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/dac/">DAC</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./i2c.md">I2C</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/i2c/">I2C</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./spi.md">SPI</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/spi/">SPI</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./gpio.md">GPIO</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/gpio/">GPIO</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./usart.md">USART</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./peripheral/usart/">USART</a>
                   </li>
               </ul>
               <p class="caption"><span class="caption-text">System</span></p>
               <ul>
-                  <li class="toctree-l1"><a class="" href="./dma.md">DMA</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/dma/">DMA</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./rcc.md">RCC</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/rcc/">RCC</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./timer.md">Timer</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/timer/">Timer</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./rtos.md">FreeRTOS</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/rtos/">FreeRTOS</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./nvic.md">Interrupt</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/nvic/">Interrupt</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./iwdg.md">Internal Watchdog</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/iwdg/">Internal Watchdog</a>
                   </li>
-                  <li class="toctree-l1"><a class="" href="./ext-nvic.md">External Interrupt</a>
+                  <li class="toctree-l1"><a class="reference internal" href="./system/ext-nvic/">External Interrupt</a>
                   </li>
               </ul>
       </div>
@@ -140,6 +148,7 @@
     <script>var base_url = ".";</script>
     <script src="./js/theme_extra.js"></script>
     <script src="./js/theme.js"></script>
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js"></script>
       <script src="./search/main.js"></script>
     <script>
         jQuery(function () {
