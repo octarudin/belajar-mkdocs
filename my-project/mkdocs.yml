@@ -1,0 +1,37 @@
+site_name: My STM32 Documentation
+nav:
+  - Introduction:
+    - Getting Started: introduction/started.md
+    - How To: introduction/howto.md
+    - About: introduction/about.md
+
+  - Peripheral: 
+    - ADC: peripheral/adc.md
+    - CAN: peripheral/can.md
+    - DAC: peripheral/dac.md
+    - I2C: peripheral/i2c.md
+    - SPI: peripheral/spi.md
+    - GPIO: peripheral/gpio.md
+    - USART: peripheral/usart.md
+
+  - System:
+    - DMA: system/dma.md
+    - RCC: system/rcc.md
+    - Timer: system/timer.md
+    - FreeRTOS: system/rtos.md
+    - Interrupt: system/nvic.md
+    - Internal Watchdog: system/iwdg.md
+    - External Interrupt: system/ext-nvic.md
+
+theme: 
+  name: readthedocs
+  analytics:
+      gtag: G-ABC123
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      inline_syntax: ['$', '$$']
+      generic: true
+
+extra_javascript:
+  - https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-mml-chtml.js
